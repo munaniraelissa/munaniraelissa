@@ -5,28 +5,37 @@ Put a square photo at `images/profile.jpg` (about 600×600). Until then the site
 
 ## 2. Host it
 
-### Option A – Netlify (recommended: gives you the visual editor)
-1. Go to https://app.netlify.com → **Add new site → Import an existing project → GitHub** → pick `munaniraelissa/munaniraelissa`.
-2. Leave the build command empty and the publish directory as `.`, then click **Deploy**.
-3. Turn on the editor login:
-   - **Site configuration → Identity → Enable Identity**
-   - **Registration → Invite only**, then **Invite users** and invite yourself
-   - **Services → Git Gateway → Enable**
-4. Accept the email invite and set a password.
-
-### Option B – GitHub Pages
+### Option A – GitHub Pages
 1. On GitHub go to **Settings → Pages**.
 2. **Source: Deploy from a branch**, Branch: `main`, folder `/ (root)` → Save.
 3. The site appears at `https://munaniraelissa.github.io/munaniraelissa/`.
    (For the shorter `https://munaniraelissa.github.io`, the repo would have to be named `munaniraelissa.github.io`.)
 
+### Option B – Netlify
+1. Go to https://app.netlify.com → **Add new site → Import an existing project → GitHub** → pick `munaniraelissa/munaniraelissa`.
+2. Leave the build command empty and the publish directory as `.`, then click **Deploy**.
+
 ## 3. Add a new project (no code)
 
-**On Netlify:** open `https://<your-site>.netlify.app/admin/`, log in, go to **Portfolio → Projects**,
-click **Add Projects**, fill in the form (title, category, link, screenshot, description, tags) and click **Publish**.
-The site updates by itself in about a minute.
+The admin panel works the same on GitHub Pages and Netlify.
 
-**On GitHub only:** open `data/projects.json` on github.com, click the ✏️ pencil, copy one project block
+### One-time: create your login token
+1. On GitHub open **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**
+   (https://github.com/settings/personal-access-tokens/new).
+2. Name: `portfolio-admin`. Expiration: up to 1 year.
+3. **Repository access → Only select repositories →** `munaniraelissa/munaniraelissa`.
+4. **Permissions → Repository permissions → Contents → Read and write**.
+5. Click **Generate token** and copy it. Keep it private, like a password.
+
+### Every time
+1. Open `https://munaniraelissa.github.io/munaniraelissa/admin/` (or `/admin/` on your Netlify site).
+2. Click **Sign In Using Access Token** and paste the token (only needed the first time on each browser).
+3. Go to **Portfolio → Projects**, click **Add**, fill in the form and upload a screenshot, then **Save**.
+4. The change is committed to GitHub and the live site updates in 1–2 minutes.
+
+Do **not** use "Sign In with GitHub" – that button needs an extra login server. Use the access token.
+
+**Without the admin panel:** open `data/projects.json` on github.com, click the ✏️ pencil, copy one project block
 `{ ... },`, change the text, and click **Commit changes**.
 
 Each project has these fields:
@@ -48,14 +57,9 @@ Each project has these fields:
 
 Screenshots go in `images/projects/`. A 1200×675 JPG keeps the site fast.
 
-**On your computer (admin panel offline):** never open `admin/index.html` by double-clicking.
-Open two terminals in the project folder and run:
-```
-npx decap-server
-npx serve .
-```
-Then open http://localhost:3000/admin/ and click **Login**. Changes are saved to your local files;
-commit and push them afterwards so they go live.
+**On your computer:** open the site through a local server (see "Preview locally"), go to `/admin/`
+in Chrome or Edge and click **Work with Local Repository**, then choose this project folder.
+Changes are saved to your files; commit and push them afterwards so they go live.
 
 ## Change the colour
 Edit `--primary` at the top of `assets/css/style.css`.

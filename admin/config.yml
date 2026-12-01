@@ -1,12 +1,10 @@
-# Decap CMS configuration — lets you add/edit projects from a web form at /admin/
-# Works on Netlify with Identity + Git Gateway enabled (see HOW-TO-UPDATE.md).
+# Sveltia CMS configuration — lets you add/edit projects from a web form at /admin/
+# Works on GitHub Pages AND Netlify. Log in with a GitHub personal access token
+# (see HOW-TO-UPDATE.md). Saving commits straight to the repository.
 backend:
-  name: git-gateway
+  name: github
+  repo: munaniraelissa/munaniraelissa
   branch: main
-
-# Local editing: run `npx decap-server` + `npx serve .` then open http://localhost:3000/admin/
-# (Only used on localhost; on Netlify the normal login is used.)
-local_backend: true
 
 media_folder: "images/projects"
 public_folder: "images/projects"
