@@ -1,0 +1,110 @@
+{
+  "projects": [
+    {
+      "title": "KOTUTIMU",
+      "subtitle": "Savings & Loans Cooperative Platform",
+      "category": "Web App",
+      "client": "KOTUTIMU Cooperative",
+      "location": "Kicukiro, Kanombe – Kigali, Rwanda",
+      "url": "https://kotutimu.rw/",
+      "image": "images/projects/kotutimu.jpg",
+      "description": "Website and member web application for a savings and loans cooperative in Kicukiro, Kigali. Presents the cooperative's services and live member statistics, with a secure member login.",
+      "details": "KOTUTIMU is a savings and loans cooperative founded in 2009. The platform combines a public bilingual website, which presents the cooperative, its services and its figures, with a web application where members log in to follow their financial status.",
+      "features": [
+        "Bilingual interface (English / Kinyarwanda)",
+        "Secure member login to the cooperative web application",
+        "Live statistics: members, savings, loans given and staff",
+        "Services: member loans, income-generating projects, social support and family welfare",
+        "Blog and \"Request a call back\" contact form"
+      ],
+      "technologies": [],
+      "tags": ["Bilingual (EN/RW)", "Member Portal", "Savings & Loans", "Fintech"],
+      "published": true
+    },
+    {
+      "title": "Wethelink",
+      "subtitle": "B2B Wholesale Marketplace",
+      "category": "E-commerce",
+      "client": "Wethelink",
+      "location": "Kigali, Rwanda",
+      "url": "https://wethelink.com/",
+      "image": "images/projects/wethelink.jpg",
+      "description": "B2B marketplace connecting buyers with verified suppliers, wholesalers and manufacturers in Rwanda, with wholesale pricing, minimum order quantities and direct WhatsApp chat with sellers.",
+      "details": "Wethelink lets businesses find quality products and trusted suppliers in one place. Buyers browse wholesale listings by category, compare prices and minimum order quantities, and contact the seller directly on WhatsApp.",
+      "features": [
+        "Product search and category browsing (agriculture, automotive, beauty, construction, e-mobility, electronics, fashion, food, home)",
+        "Wholesale listings with prices in RWF and minimum order quantity (MOQ)",
+        "Verified manufacturers and suppliers directory",
+        "\"Chat Now\" on WhatsApp for every product",
+        "Buyer and supplier registration and login, English / Kinyarwanda"
+      ],
+      "technologies": ["Laravel", "PHP", "Bootstrap", "jQuery"],
+      "tags": ["Marketplace", "Wholesale", "WhatsApp Chat", "Bilingual (EN/RW)"],
+      "published": true
+    },
+    {
+      "title": "Give A Hand Organisation",
+      "subtitle": "NGO Website for Children with Disabilities",
+      "category": "NGO Website",
+      "client": "Give A Hand Organisation (GAHO)",
+      "location": "Kigali, Rwanda",
+      "url": "https://giveahandorganisation.org",
+      "image": "images/projects/giveahand.jpg",
+      "description": "Website for an NGO supporting children with disabilities in Rwanda. Showcases programs and impact, and lets visitors donate, volunteer or sponsor a child.",
+      "details": "GAHO empowers children with disabilities and works to remove the barriers they face. The website tells the organisation's story, presents its programs and makes it easy for supporters around the world to donate, volunteer or sponsor a child.",
+      "features": [
+        "Mission, vision and values presentation",
+        "Programs: inclusive education, school construction, therapy, assistive devices, nutrition, family support and sports",
+        "Online donations (PayPal) and \"Sponsor a Child\" page",
+        "News / blog posts and photo gallery managed by the organisation",
+        "Team (administration) page and contact form"
+      ],
+      "technologies": ["Laravel", "PHP", "Bootstrap", "jQuery"],
+      "tags": ["Donations", "Sponsor a Child", "Blog & Gallery", "Admin Panel"],
+      "published": true
+    },
+    {
+      "title": "MILMALL ERP",
+      "subtitle": "Cloud POS, Inventory & Business Management",
+      "category": "ERP System",
+      "client": "MILMALL",
+      "location": "Rwanda",
+      "url": "https://milmall.rw/",
+      "image": "images/projects/milmall.jpg",
+      "description": "Cloud-based ERP for small and mid-sized businesses: point of sale, invoicing, multi-branch inventory, HR & payroll, CRM and reports, with templates for pharmacies, shops and repair businesses.",
+      "details": "MILMALL ERP helps businesses automate their management at very low cost. It runs in the browser with no installation and is used by hundreds of registered businesses to sell, invoice, track stock and manage staff.",
+      "features": [
+        "Point of sale (POS) and invoicing",
+        "Multi-branch and warehouse inventory with lot and expiry tracking",
+        "HR & payroll, CRM and repair-shop job sheets",
+        "Industry templates: departmental stores, pharmacies, liquor shops, electronics, repair shops",
+        "Role-based user permissions and business reports",
+        "475+ registered businesses and 50K+ invoices created"
+      ],
+      "technologies": ["Laravel", "PHP", "Bootstrap", "jQuery"],
+      "tags": ["POS", "Inventory", "HR & Payroll", "SaaS"],
+      "published": true
+    },
+    {
+      "title": "Gilanta SuperApp",
+      "subtitle": "One App. One Africa.",
+      "category": "Mobile App",
+      "client": "Gilanta LTD",
+      "location": "Africa",
+      "url": "https://gilanta.app/",
+      "image": "",
+      "description": "A multi-role super app connecting customers with services, deliveries and rides, with dedicated apps for customers, drivers, stores, service providers and workers, plus mobile money payments.",
+      "details": "Gilanta brings services, deliveries and rides together in one platform. Each type of user gets its own app experience, all connected in real time, with mobile money and card payments.",
+      "features": [
+        "Five role-based apps: Customer, Driver / Delivery, Store, Service Provider and Worker",
+        "Mobile money and card payments",
+        "Real-time service and delivery tracking with GPS routing",
+        "Earnings reports for drivers",
+        "Store inventory, low-stock alerts and loyalty rewards"
+      ],
+      "technologies": [],
+      "tags": ["Super App", "Real-time Tracking", "Mobile Money", "Multi-role"],
+      "published": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+# Decap CMS configuration — lets you add/edit projects from a web form at /admin/
+# Works on Netlify with Identity + Git Gateway enabled (see HOW-TO-UPDATE.md).
+backend:
+  name: git-gateway
+  branch: main
+
+# Local editing: run `npx decap-server` + `npx serve .` then open http://localhost:3000/admin/
+# (Only used on localhost; on Netlify the normal login is used.)
+local_backend: true
+
+media_folder: "images/projects"
+public_folder: "images/projects"
+
+collections:
+  - name: "portfolio"
+    label: "Portfolio"
+    files:
+      - name: "projects"
+        label: "Projects"
+        file: "data/projects.json"
+        format: "json"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.category}}"
+            add_to_top: true
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false, hint: "Short tagline, e.g. Cloud POS & Inventory System" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Web App", "Website", "E-commerce", "ERP System", "Mobile App", "NGO Website", "IoT", "Other"]
+              - { label: "Client", name: "client", widget: "string", required: false }
+              - { label: "Location", name: "location", widget: "string", required: false, hint: "e.g. Kigali, Rwanda" }
+              - { label: "Year", name: "year", widget: "string", required: false, hint: "e.g. 2025" }
+              - { label: "My role", name: "role", widget: "string", required: false, hint: "e.g. Full-stack developer" }
+              - { label: "Live URL", name: "url", widget: "string", required: false, hint: "e.g. https://example.com" }
+              - { label: "Screenshot", name: "image", widget: "image", required: false, hint: "Optional. 16:9 images look best (e.g. 1200x675)." }
+              - { label: "Short description (card)", name: "description", widget: "text" }
+              - { label: "Full description (details popup)", name: "details", widget: "text", required: false }
+              - { label: "Key features", name: "features", widget: "list", required: false, field: { label: "Feature", name: "feature", widget: "string" } }
+              - { label: "Technologies", name: "technologies", widget: "list", required: false, hint: "Comma separated, e.g. Laravel, MySQL, Flutter" }
+              - { label: "Tags", name: "tags", widget: "list", required: false, hint: "Comma separated, e.g. POS, Inventory" }
+              - { label: "Show on website", name: "published", widget: "boolean", default: true }
