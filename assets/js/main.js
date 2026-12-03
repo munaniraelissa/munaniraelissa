@@ -108,9 +108,11 @@
   const chips = (list, cls = "") => (list || []).filter(Boolean).map((t) => `<span class="${cls}">${esc(t)}</span>`).join("");
 
   function card(p, i) {
-    const link = p.url
-      ? `<a class="project-link" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></a>`
-      : "";
+    const link = p.comingSoon
+      ? `<span class="project-soon"><i class="fa-regular fa-clock"></i> Coming soon</span>`
+      : p.url
+        ? `<a class="project-link" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></a>`
+        : "";
     return `
       <article class="project-card reveal">
         <button class="project-thumb" data-open="${i}" aria-label="View details of ${esc(p.title)}">${thumbHtml(p)}${p.category ? `<span class="project-category">${esc(p.category)}</span>` : ""}<span class="thumb-overlay"><i class="fa-solid fa-expand"></i> View details</span></button>
@@ -153,7 +155,7 @@
         ${features ? `<h4>Key Features</h4><ul class="modal-features">${features}</ul>` : ""}
         ${tech ? `<h4>Technologies</h4><div class="tags">${tech}</div>` : ""}
         ${p.tags && p.tags.length ? `<div class="tags">${chips(p.tags)}</div>` : ""}
-        ${p.url ? `<a class="btn btn-primary" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Visit ${esc(hostname(p.url) || "project")}</a>` : ""}
+        ${p.comingSoon ? `<span class="btn btn-outline project-soon-btn"><i class="fa-regular fa-clock"></i> Coming soon</span>` : p.url ? `<a class="btn btn-primary" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Visit ${esc(hostname(p.url) || "project")}</a>` : ""}
       </div>`;
     lastFocus = document.activeElement;
     modal.hidden = false;

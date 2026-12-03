@@ -1,6 +1,30 @@
 {
   "projects": [
     {
+      "title": "HMS Booking",
+      "subtitle": "Hotel Management & Online Booking System",
+      "category": "Web App",
+      "client": "Personal project",
+      "location": "Kigali, Rwanda",
+      "url": "",
+      "comingSoon": true,
+      "image": "images/projects/hms-booking.jpg",
+      "description": "Hotel website and management system where guests check room availability, book and pay online, while staff manage rooms, reservations and guests from a secure back office.",
+      "details": "HMS Booking combines a public hotel website with an online booking engine and a staff back office. Guests search by dates and number of guests, browse room types with prices, and book in a few steps; the hotel team manages rooms, rates and reservations behind a secure login.",
+      "features": [
+        "Room availability search by check-in / check-out dates, adults and children",
+        "Room types with photos, capacity, nightly prices and detail pages",
+        "Online booking with promo codes and option to send the booking to WhatsApp",
+        "Guest accounts with profile and booking history",
+        "Staff back office with secure login for rooms, rates and reservations",
+        "Four languages: English, French, Kinyarwanda and Kiswahili",
+        "Gallery, newsletter subscription and contact page"
+      ],
+      "technologies": ["Laravel", "PHP", "Bootstrap", "jQuery"],
+      "tags": ["Hotel Booking", "Reservations", "Multilingual", "Back Office"],
+      "published": true
+    },
+    {
       "title": "KOTUTIMU",
       "subtitle": "Financial Management System for a Savings & Loans Cooperative",
       "category": "Web App",

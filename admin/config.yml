@@ -35,6 +35,7 @@ collections:
               - { label: "Year", name: "year", widget: "string", required: false, hint: "e.g. 2025" }
               - { label: "My role", name: "role", widget: "string", required: false, hint: "e.g. Full-stack developer" }
               - { label: "Live URL", name: "url", widget: "string", required: false, hint: "e.g. https://example.com" }
+              - { label: "Coming soon (shows 'Coming soon' instead of the Visit link)", name: "comingSoon", widget: "boolean", default: false, required: false }
               - { label: "Screenshot", name: "image", widget: "image", required: false, hint: "Optional. 16:9 images look best (e.g. 1200x675)." }
               - { label: "Short description (card)", name: "description", widget: "text" }
               - { label: "Full description (details popup)", name: "details", widget: "text", required: false }
